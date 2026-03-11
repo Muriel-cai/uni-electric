@@ -1,0 +1,54 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/alarm/index",
+    "pages/intelligence/index",
+    "pages/info/info",
+    "pages/eqList/index",
+    "pages/eqList/details",
+    "pages/eqList/addEq",
+    "pages/lineList/details",
+    "pages/statistics/index",
+    "pages/statistics/trend",
+    "pages/message/message"
+  ],
+  "window": {
+    "navigationBarTitleText": "测试标题",
+    "navigationStyle": "custom"
+  },
+  "tabBar": {
+    "color": "#4D4D4D",
+    "selectedColor": "#02B7DA",
+    "backgroundColor": "#FFF",
+    "position": "bottom",
+    "list": [
+      {
+        "text": "首页",
+        "pagePath": "pages/index/index",
+        "iconPath": "static/tabbar/shouye-weidianji-01.png",
+        "selectedIconPath": "static/tabbar/shouye-dianji-01.png"
+      },
+      {
+        "text": "警情",
+        "pagePath": "pages/alarm/index",
+        "iconPath": "static/tabbar/jingqing-weidianji-01.png",
+        "selectedIconPath": "static/tabbar/jingqing-dianji-01.png"
+      },
+      {
+        "text": "智能",
+        "pagePath": "pages/intelligence/index",
+        "iconPath": "static/tabbar/gongzuotai-weidianji-01.png",
+        "selectedIconPath": "static/tabbar/gongzuotai-dianji-01.png"
+      },
+      {
+        "text": "我的",
+        "pagePath": "pages/info/info",
+        "iconPath": "static/tabbar/wode-weidianji-01.png",
+        "selectedIconPath": "static/tabbar/wode-dianji-01.png"
+      }
+    ]
+  },
+  "usingComponents": {
+    "pyh-nv": "/components/pyh-nv/pyh-nv"
+  }
+}

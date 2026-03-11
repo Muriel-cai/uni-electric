@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "智能页面",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "fui-dropdown-menu": "../../components/firstui/fui-dropdown-menu/fui-dropdown-menu",
+    "pyh-nv": "../../components/pyh-nv/pyh-nv"
+  }
+}

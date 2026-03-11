@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "设备页面",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "fui-input": "../../components/firstui/fui-input/fui-input",
+    "fui-list": "../../components/firstui/fui-list/fui-list",
+    "fui-list-cell": "../../components/firstui/fui-list-cell/fui-list-cell",
+    "pyh-nv": "../../components/pyh-nv/pyh-nv"
+  }
+}

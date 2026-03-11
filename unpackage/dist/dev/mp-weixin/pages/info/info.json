@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "我的页面",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "pyh-nv": "../../components/pyh-nv/pyh-nv"
+  }
+}

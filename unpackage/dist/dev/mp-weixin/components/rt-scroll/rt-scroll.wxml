@@ -1,0 +1,1 @@
+<view class="nav-box"><scroll-view scroll-x="true" bindscroll="{{c}}" class="scroll-view" bounces="true" show-scrollba="false" enhanced="true" scroll-anchoring="true"><view class="{{a}}" style="{{b}}"><slot></slot></view></scroll-view><view class="scroll-box" hidden="{{!e}}"><view class="scroll" style="{{d}}"></view></view></view>

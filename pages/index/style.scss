@@ -1,0 +1,164 @@
+.eqList {
+		width: 100%;
+		margin-bottom: 30upx;
+
+		.eqItem {
+			position: relative;
+			background: #fff;
+			border-radius: 5px;
+
+			&_top {
+				padding: 30upx;
+				margin-bottom: 20upx;
+				border-bottom: 1px solid #F4F5F6;
+
+				&_img {
+					width: 110upx;
+					height: 110upx;
+					margin-right: 25upx;
+					background: #F1F1F1;
+					;
+					padding: 10upx;
+					border-radius: 5px;
+
+					.eqImg {
+						width: 100%;
+						height: 100%;
+					}
+				}
+
+				&_info {
+					.eqName {
+						font-size: 32upx;
+						padding: 10upx 0 26upx;
+					}
+
+					.eqDesc {
+						color: rgba(0, 0, 0, 0.6);
+						line-height: 34upx;
+					}
+				}
+			}
+
+			&_bot {
+				padding: 30upx;
+				margin-bottom: 20upx;
+
+				&_img {
+					width: 64upx;
+					height: 64upx;
+					margin-right: 5px;
+
+					.botImg {
+						width: 100%;
+						height: 100%;
+					}
+				}
+
+				&_info {
+					text-align: left;
+
+					.num {
+						font-size: 36upx;
+						color: #000000;
+						font-weight: 500;
+						line-height: 50upx;
+					}
+
+					.unit {
+						font-size: 24upx;
+						color: rgba(0, 0, 0, 0.60);
+						font-weight: 400;
+					}
+
+					.text {
+						font-size: 28upx;
+						color: rgba(0, 0, 0, 0.60);
+					}
+				}
+			}
+		}
+	}
+
+	.eqTjPic {
+		width: 72upx;
+		height: 72upx;
+	}
+
+	.lineBox {
+		position: relative;
+		width: 690upx;
+
+		&_title {
+			color: $uni-text-color;
+			font-weight: bold;
+			margin-bottom: 20rpx;
+		}
+
+		.lineItem {
+			position: relative;
+			border-left: 6upx solid #02B7DA;
+			border-radius: 5upx;
+			background: #fff;
+			padding: 30upx;
+			margin-left: 40rpx;
+			color: rgba(0, 0, 0, 0.6);
+
+			&_before {
+				position: absolute;
+				left: -40upx;
+				top: 0;
+				width: 24upx;
+				height: 24upx;
+				border-radius: 50%;
+				background: rgba(2, 183, 218, 0.20);
+				text-align: center;
+				line-height: 24upx;
+
+				.point {
+					position: absolute;
+					display: inline-block;
+					width: 12upx;
+					height: 12upx;
+					border-radius: 50%;
+					background: rgba(2, 183, 218, 1);
+					top: 6upx;
+					left: 6upx;
+				}
+			}
+
+			&_text {
+				margin-top: 15rpx;
+			}
+
+			&_con {
+				background: rgba(0, 0, 0, 0.05);
+				border-radius: 8px;
+				margin-top: 30rpx;
+				display: flex;
+
+				.item-box {
+					.item {
+						padding: 30rpx 40rpx;
+						text-align: center;
+
+						&_name {
+							font-size: 32rpx;
+							color: #000000;
+							text-align: center;
+							font-weight: 500;
+							line-height: 40rpx;
+						}
+
+						&_desc {
+							font-size: 28rpx;
+							color: rgba(0, 0, 0, 0.60);
+							text-align: center;
+							font-weight: 400;
+							line-height: 36rpx;
+						}
+					}
+				}
+			}
+		}
+	}

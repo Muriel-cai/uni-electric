@@ -1,0 +1,30 @@
+
+.nav-box {
+		width: 94%;
+		margin: 24rpx 24rpx 0;
+}
+.navG {
+		display: grid;
+		grid-auto-flow: column;
+		grid-template-columns: repeat(auto-fill, 1fr);
+}
+.navF {
+		display: flex;
+		flex-wrap: nowrap;
+}
+.scroll-box {
+		width: 70rpx;
+		height: 10rpx;
+		background: #000000;
+		border-radius: 5rpx;
+		margin: 24rpx auto 40rpx;
+}
+.scroll {
+		width: 30rpx;
+		height: 100%;
+		background: #FF6464;
+		border-radius: 5rpx;
+}
+.scroll-view {
+		background-color: black;
+}

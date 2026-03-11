@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "用电统计",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "w-picker": "../../components/w-picker/w-picker",
+    "pyh-nv": "../../components/pyh-nv/pyh-nv",
+    "uni-col": "../../uni_modules/uni-row/components/uni-col/uni-col",
+    "uni-row": "../../uni_modules/uni-row/components/uni-row/uni-row"
+  }
+}

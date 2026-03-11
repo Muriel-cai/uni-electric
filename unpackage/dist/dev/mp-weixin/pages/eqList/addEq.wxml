@@ -1,0 +1,1 @@
+<view><pyh-nv wx:if="{{c}}" class="r" u-r="nv" bindnvBackTap="{{b}}" u-i="20189a9f-0" bind:__l="__l" u-p="{{c}}"></pyh-nv><view class="navBox" style="{{'padding-top:' + d}}"></view><view class="content"><view></view></view></view>

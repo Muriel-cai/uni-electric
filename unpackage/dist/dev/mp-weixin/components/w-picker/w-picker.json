@@ -1,0 +1,13 @@
+{
+  "component": true,
+  "usingComponents": {
+    "date-picker": "./date-picker",
+    "range-picker": "./range-picker",
+    "half-picker": "./half-picker",
+    "shortterm-picker": "./shortterm-picker",
+    "time-picker": "./time-picker",
+    "selector-picker": "./selector-picker",
+    "region-picker": "./region-picker",
+    "linkage-picker": "./linkage-picker"
+  }
+}

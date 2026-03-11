@@ -1,0 +1,111 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.navBox.data-v-9d9e0484 {
+  padding: 88rpx 20rpx 20rpx;
+}
+.trendBox.data-v-9d9e0484 {
+  position: relative;
+}
+.trendBox_item.data-v-9d9e0484 {
+  background: #fff;
+  border-radius: 10px;
+  padding: 30rpx 10rpx;
+  margin-bottom: 30rpx;
+}
+.trendBox_item_title.data-v-9d9e0484 {
+  position: relative;
+  padding-left: 40rpx;
+  height: 45rpx;
+  line-height: 45rpx;
+  font-size: 32rpx;
+  color: #000000;
+  font-weight: 400;
+  margin-bottom: 30rpx;
+}
+.trendBox_item_title.data-v-9d9e0484:before {
+  position: absolute;
+  content: "";
+  left: 15rpx;
+  top: 2rpx;
+  width: 3px;
+  height: 40rpx;
+  background: #02B7DA;
+}
+.trendBox_item_title .daySel.data-v-9d9e0484 {
+  background: rgba(0, 0, 0, 0.06);
+  width: 122rpx;
+  height: 46rpx;
+  border-radius: 4px;
+  padding: 5rpx;
+  font-size: 26rpx;
+  color: rgba(0, 0, 0, 0.6);
+  text-align: center;
+  font-weight: 400;
+}
+.trendBox_item_title .daySel .dayText.data-v-9d9e0484 {
+  display: inline-block;
+  width: 56rpx;
+  height: 36rpx;
+  line-height: 36rpx;
+}
+.trendBox_item_title .daySel .activeDay.data-v-9d9e0484 {
+  background: #fff;
+  color: #02B7DA;
+}
+.trendBox_item_title .dateSel.data-v-9d9e0484 {
+  background: rgba(0, 0, 0, 0.06);
+  border-radius: 4px;
+  height: 46rpx;
+  line-height: 46rpx;
+  margin-left: 10rpx;
+  padding: 5rpx;
+  font-size: 26rpx;
+  color: rgba(0, 0, 0, 0.6);
+}
+.trendBox_item_title .daySelect.data-v-9d9e0484 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 110rpx;
+  height: 46rpx;
+  border: 1px solid #979797;
+  border-radius: 4px;
+  font-size: 26rpx;
+  color: #000000;
+  text-align: center;
+  font-weight: 400;
+  line-height: 46rpx;
+  padding: 0 5rpx;
+}
+.trendBox_item_title .ev-desc.data-v-9d9e0484 {
+  font-size: 24rpx;
+  color: rgba(0, 0, 0, 0.6);
+  text-align: center;
+  font-weight: 400;
+}
+.trendBox_item .charts-box.data-v-9d9e0484 {
+  margin-bottom: 30rpx;
+}

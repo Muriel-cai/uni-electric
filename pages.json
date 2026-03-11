@@ -1,0 +1,157 @@
+{
+	"easycom": {
+			"autoscan": true,
+			"custom": {
+				// uni-ui 规则如下配置
+				"^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue",
+				"fui-(.*)": "@/components/firstui/fui-$1/fui-$1.vue"
+			}
+		},
+		
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				// #ifdef MP-WEIXIN || H5 || APP
+				"navigationStyle": "custom",
+				// #endif
+				"navigationBarTitleText": "智安用电",
+				"usingComponents": {
+					'component-layout': "pages/design/components/layout/layout"
+				},
+				"h5":{
+					"pullToRefresh": {
+						"color": "#2C337C"
+					}
+				}
+			}
+		},
+		{
+			"path" : "pages/alarm/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "警情页面",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/intelligence/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "智能页面",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/info/info",
+			"style" : 
+			{
+				"navigationBarTitleText" : "我的页面",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/eqList/index", 
+			"style" : 
+			{
+				"navigationBarTitleText" : "设备页面",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/eqList/details", 
+			"style" : 
+			{
+				"navigationBarTitleText" : "设备详情页",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/eqList/addEq", 
+			"style" : 
+			{
+				"navigationBarTitleText" : "线路添加页",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/lineList/details", 
+			"style" : 
+			{
+				"navigationBarTitleText" : "线路详情页",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/statistics/index", 
+			"style" : 
+			{
+				"navigationBarTitleText" : "用电统计",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/statistics/trend", 
+			"style" : 
+			{
+				"navigationBarTitleText" : "用电趋势",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/message/message",
+			"style" : 
+			{
+				"navigationBarTitleText" : "测试页面",
+				"enablePullDownRefresh" : false
+			}
+		}
+		
+		
+		
+	],
+	"globalStyle": {
+		// "navigationBarTextStyle": "white",
+		"navigationBarTitleText": "测试标题",
+		"navigationStyle":"custom"
+	},
+	"uniIdRouter": {},
+	"tabBar": {
+		"color": "#4D4D4D",
+		"selectedColor": "#02B7DA",
+		"backgroundColor": "#FFF",
+		"position": "bottom",
+		"list": [
+			{
+				"text": "首页",
+				"pagePath": "pages/index/index",
+				"iconPath": "static/tabbar/shouye-weidianji-01.png",
+				"selectedIconPath": "static/tabbar/shouye-dianji-01.png"
+			},
+			{
+				"text": "警情",
+				"pagePath": "pages/alarm/index",
+				"iconPath": "static/tabbar/jingqing-weidianji-01.png",
+				"selectedIconPath": "static/tabbar/jingqing-dianji-01.png"
+			},
+			{
+				"text": "智能",
+				"pagePath": "pages/intelligence/index",
+				"iconPath": "static/tabbar/gongzuotai-weidianji-01.png", 
+				"selectedIconPath": "static/tabbar/gongzuotai-dianji-01.png"
+			},
+			// {
+			// 	"text": "测试",
+			// 	"pagePath": "pages/message/message",
+			// 	"iconPath": "static/tabbar/wode-weidianji-01.png",
+			// 	"selectedIconPath": "static/tabbar/wode-dianji-01.png"
+			// }
+			{
+				"text": "我的",
+				"pagePath": "pages/info/info",
+				"iconPath": "static/tabbar/wode-weidianji-01.png",
+				"selectedIconPath": "static/tabbar/wode-dianji-01.png"
+			}
+		]
+	}
+}

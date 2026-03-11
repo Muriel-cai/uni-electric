@@ -1,0 +1,20 @@
+{
+    "id": "rt-scroll",
+    "name": "自定义滚动条，与scroll-view组合",
+    "version": "1.0.0",
+    "description": "封装的自定义滚动条，与scroll-view组合，有两种展示模式，横向排列和横向纵数据排列，兼容H5、app、微信小程序",
+    "keywords": [
+        "scroll",
+        "nav"
+    ],
+    "dcloudext": {
+        "category": [
+            "前端组件",
+            "通用组件"
+        ]
+    },
+    "dependencies": {
+        "@uni-helper/uni-app-types": "^1.0.0-alpha.6",
+        "ucharts": "^0.0.0"
+    }
+}

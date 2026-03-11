@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "线路添加页",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "pyh-nv": "../../components/pyh-nv/pyh-nv"
+  }
+}

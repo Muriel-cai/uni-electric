@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "智安用电",
+  "usingComponents": {
+    "pyh-nv": "../../components/pyh-nv/pyh-nv",
+    "fui-dropdown-menu": "../../components/firstui/fui-dropdown-menu/fui-dropdown-menu",
+    "uni-col": "../../uni_modules/uni-row/components/uni-col/uni-col",
+    "uni-row": "../../uni_modules/uni-row/components/uni-row/uni-row"
+  }
+}

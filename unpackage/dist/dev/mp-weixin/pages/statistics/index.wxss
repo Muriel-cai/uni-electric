@@ -1,0 +1,275 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.font-custom.data-v-6e199430 {
+  font-family: UniDreamLED;
+}
+.navBox.data-v-6e199430 {
+  background: linear-gradient(180deg, #6AECFF 0%, #99F0FC 100%);
+  padding: 88rpx 20rpx 20rpx;
+}
+.conBox.data-v-6e199430 {
+  z-index: 2;
+}
+.content.data-v-6e199430 {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 690rpx;
+  padding: 10rpx 30rpx 20rpx;
+}
+.content .iconfont.data-v-6e199430 {
+  font-size: 24px;
+}
+.content .bgBox.data-v-6e199430 {
+  position: absolute;
+  width: 100%;
+  height: 300rpx;
+  background: linear-gradient(180deg, #99F0FC 0%, #DCF4F8 50%, #F4F5F6 91%);
+  padding: 30rpx 0 80rpx;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 0;
+}
+.handleBox.data-v-6e199430 {
+  width: 100%;
+  height: 42rpx;
+  font-size: 32rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 45rpx;
+  z-index: 10;
+}
+.levelBox.data-v-6e199430 {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  background: linear-gradient(180deg, #99F0FC 0%, #DCF4F8 41%);
+  padding: 30rpx 0;
+}
+.levelBox .numBox.data-v-6e199430 {
+  display: block;
+  width: 64rpx;
+  height: 88rpx;
+  background: rgba(0, 0, 0, 0.43);
+  border-radius: 8px;
+  font-family: UniDreamLED;
+  font-size: 68rpx;
+  line-height: 88rpx;
+  color: #FFFFFF;
+  text-align: center;
+  margin-right: 10rpx;
+}
+.levelBox .point.data-v-6e199430 {
+  display: block;
+  width: 10rpx;
+  height: 10rpx;
+  background: #EA3535;
+  border-radius: 50%;
+  margin-right: 10rpx;
+}
+.levelBox .numBoxaMin.data-v-6e199430 {
+  display: block;
+  width: 48rpx;
+  height: 58rpx;
+  background: rgba(179, 0, 0, 0.3);
+  border-radius: 8px;
+  font-family: UniDreamLED;
+  font-size: 56rpx;
+  color: #EA3535;
+  text-align: center;
+  margin-right: 10rpx;
+  line-height: 58rpx;
+}
+.levelText.data-v-6e199430 {
+  font-family: PingFangSC-Regular;
+  font-size: 28rpx;
+  color: #000000;
+  text-align: center;
+  font-weight: 400;
+  margin-bottom: 30rpx;
+}
+.evbox.data-v-6e199430 {
+  border-radius: 5px;
+}
+.evbox_title.data-v-6e199430 {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+.evbox_title .daySelect.data-v-6e199430 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 110rpx;
+  height: 46rpx;
+  border: 1px solid #979797;
+  border-radius: 4px;
+  font-size: 26rpx;
+  color: #000000;
+  text-align: center;
+  font-weight: 400;
+  line-height: 46rpx;
+  padding: 0 5rpx;
+}
+.evbox_title .ev-desc.data-v-6e199430 {
+  font-size: 24rpx;
+  color: rgba(0, 0, 0, 0.6);
+  text-align: center;
+  font-weight: 400;
+}
+.evbox_con.data-v-6e199430 {
+  padding: 30rpx;
+  margin-bottom: 40rpx;
+}
+.evbox_con_img.data-v-6e199430 {
+  width: 80rpx;
+  height: 80rpx;
+  margin-right: 5px;
+}
+.evbox_con_img .botImg.data-v-6e199430 {
+  width: 100%;
+  height: 100%;
+}
+.evbox_con_info.data-v-6e199430 {
+  text-align: left;
+}
+.evbox_con_info .num.data-v-6e199430 {
+  font-family: UniDreamLED;
+  font-size: 40rpx;
+  color: #000000;
+  line-height: 50rpx;
+}
+.evbox_con_info .unit.data-v-6e199430 {
+  font-size: 24rpx;
+  color: rgba(0, 0, 0, 0.6);
+  font-weight: 400;
+}
+.evbox_con_info .text.data-v-6e199430 {
+  font-size: 28rpx;
+  color: rgba(0, 0, 0, 0.6);
+}
+.lineBox.data-v-6e199430 {
+  position: relative;
+  width: 690rpx;
+}
+.lineBox_title.data-v-6e199430 {
+  color: #000;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+}
+.lineBox .lineItem.data-v-6e199430 {
+  position: relative;
+  border-left: 6rpx solid #02B7DA;
+  border-radius: 5rpx;
+  background: #fff;
+  padding: 30rpx;
+  margin-left: 40rpx;
+  color: rgba(0, 0, 0, 0.4);
+}
+.lineBox .lineItem_before.data-v-6e199430 {
+  position: absolute;
+  left: -40rpx;
+  top: 0;
+  width: 24rpx;
+  height: 24rpx;
+  border-radius: 50%;
+  background: rgba(2, 183, 218, 0.2);
+  text-align: center;
+  line-height: 24rpx;
+}
+.lineBox .lineItem_before .point.data-v-6e199430 {
+  position: absolute;
+  display: inline-block;
+  width: 12rpx;
+  height: 12rpx;
+  border-radius: 50%;
+  background: #02b7da;
+  top: 6rpx;
+  left: 6rpx;
+}
+.lineBox .lineItem_title.data-v-6e199430 {
+  font-size: 32rpx;
+}
+.lineBox .lineItem_title .num.data-v-6e199430 {
+  color: #000;
+  font-weight: bold;
+  font-family: UniDreamLED;
+  font-size: 40rpx;
+}
+.lineBox .lineItem_text.data-v-6e199430 {
+  margin-top: 15rpx;
+  font-size: 24rpx;
+  color: rgba(0, 0, 0, 0.4);
+}
+.lineBox .lineItem_text .desc.data-v-6e199430 {
+  font-size: 28rpx;
+  color: rgba(0, 0, 0, 0.6);
+}
+.lineBox .lineItem_con.data-v-6e199430 {
+  border-radius: 8px;
+}
+.lineBox .lineItem_con .item-box .item.data-v-6e199430 {
+  padding: 30rpx 20rpx 30rpx 0rpx;
+  text-align: center;
+}
+.lineBox .lineItem_con .item-box .item.data-v-6e199430:last-child {
+  padding-right: 0;
+}
+.lineBox .lineItem_con .item-box .item .iconBox.data-v-6e199430 {
+  width: 60rpx;
+  height: 60rpx;
+  background: rgba(2, 183, 218, 0.16);
+  border: 1px solid #02b7da;
+  border-radius: 50%;
+  line-height: 60rpx;
+}
+.lineBox .lineItem_con .item-box .item .iconBox .iconfont.data-v-6e199430 {
+  color: #02B7DA;
+  font-size: 36rpx;
+}
+.lineBox .lineItem_con .item-box .item_name.data-v-6e199430 {
+  font-size: 40rpx;
+  color: #000000;
+  text-align: left;
+  font-weight: 400;
+  line-height: 60rpx;
+  margin-bottom: 8rpx;
+  font-family: UniDreamLED;
+}
+.lineBox .lineItem_con .item-box .item_desc.data-v-6e199430 {
+  font-size: 28rpx;
+  color: rgba(0, 0, 0, 0.6);
+  text-align: center;
+  font-weight: 400;
+  line-height: 36rpx;
+}
+.lineBox .lineItem_con .item-box .item .text-min.data-v-6e199430 {
+  font-size: 20rpx;
+  line-height: 30rpx;
+}

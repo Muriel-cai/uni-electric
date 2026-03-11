@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "用电趋势",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "w-picker": "../../components/w-picker/w-picker",
+    "pyh-nv": "../../components/pyh-nv/pyh-nv",
+    "qiun-data-charts": "../../uni_modules/qiun-data-charts/components/qiun-data-charts/qiun-data-charts",
+    "zb-table": "../../uni_modules/zb-table/components/zb-table/zb-table"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "测试页面",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "fui-dropdown-menu": "../../components/firstui/fui-dropdown-menu/fui-dropdown-menu",
+    "fui-icon": "../../components/firstui/fui-icon/fui-icon",
+    "fui-list-cell": "../../components/firstui/fui-list-cell/fui-list-cell"
+  }
+}

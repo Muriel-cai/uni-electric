@@ -1,0 +1,1 @@
+<view class="w-picker-view"><picker-view class="d-picker-view" indicator-style="{{b}}" value="{{c}}" bindchange="{{d}}"><picker-view-column wx:for="{{a}}" wx:for-item="group" wx:key="b"><view wx:for="{{group.a}}" wx:for-item="item" wx:key="b" class="w-picker-item">{{item.a}}</view></picker-view-column></picker-view></view>
